@@ -6,6 +6,8 @@
 ### 1.1题目：
 ## 2.知识补充
 ### 2.1关于map和unorder_map的前前后后
+2.1.2unorder_map的相关知识及示例代码
+示例代码
 ```markdown
 #include<stdio.h>
 #include<iostream>
@@ -55,3 +57,4 @@ void main(){
 
     system("pause");
 }
+```
