@@ -6,7 +6,7 @@
 ### 1.1题目：
 ## 2.知识补充
 ### 2.1关于map和unorder_map的前前后后
-> 
+```markdown
 #include<stdio.h>
 #include<iostream>
 #include<string>
@@ -31,8 +31,7 @@ void main(){
     mymap::iterator it;
     mapping[2]=110;
     mapping[5]=220;
-    const int x=2;const int y=3;//const是一个C语言（ANSI C）的关键字，它限定一个变量不允许被改变,产生静态作用，提高安全性。
-
+    const int x=2;const int y=3;
     //寻找是否存在键值对
     //方法一：
     cout<<"find data where key=2"<<endl;
